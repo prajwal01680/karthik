@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running app.java...'
-                bat 'app.java'
+                bat 'java app.java'
             }
         }
 
